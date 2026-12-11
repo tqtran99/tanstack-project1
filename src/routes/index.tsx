@@ -96,7 +96,7 @@ function HomePage() {
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-copper to-copper-dark text-charcoal font-semibold text-lg transition-all hover:shadow-lg hover:shadow-copper/30 hover:scale-[1.02]"
             >
               <Users className="w-5 h-5" />
-              Meet Our Speakers
+              Meet Our Speakers Test2
             </Link>
             <Link
               to="/talks"
